@@ -16,3 +16,15 @@ Resellers get a 25% instant discount on 5,000+ services. Payments accepted: bKas
 
 - Reseller program: https://smm4x.com/reseller-program/
 - Telegram: https://t.me/smm4x
+
+
+## Victory Day 2026 – 16 December
+
+GitHub Victory Day update from SMM4X: celebrating Bijoy Dibosh and honouring the martyrs of Bangladesh's freedom.
+
+Happy Victory Day, Bangladesh! On 16 December we honor the courage, sacrifice, and pride that won our freedom. Celebrate Bijoy Dibosh with gratitude and unity. Visit smm4x.com – https://smm4x.com/ #VictoryDay #VictoryDayBangladesh #Bangladesh #16December #BijoyDibosh #SMM4X
+
+Listen to our Victory Day tribute:
+- SoundCloud: https://soundcloud.com/smm4x/victory-day-2026-bijoy-dibosh-bangladesh-smm4x
+- Audius: https://audius.co/smm4x/victory-day-2026-%E2%80%93-bijoy-dibosh-tribute-from-bangladesh-%7C-smm4x
+- Bandcamp: https://smm4x.bandcamp.com/
